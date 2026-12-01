@@ -19,7 +19,7 @@
     "image": "https://opengraph.githubassets.com/1/All-Hands-AI/OpenHands",
     "badge": "\u2605 94.7k",
     "cloneCmd": "docker run -it --pull=always -p 3000:3000 ghcr.io/all-hands-ai/openhands:latest",
-    "updated_at": "2026-12-01 15:00:22 WIB"
+    "updated_at": "2026-12-01 16:00:43 WIB"
   },
   {
     "id": "gh_nousresearch_hermes-agent",
@@ -31,7 +31,7 @@
     "type": "github",
     "language": "Python",
     "stars": "267.4k",
-    "forks": "60821",
+    "forks": "60829",
     "license": "MIT",
     "data_quality": "live",
     "html_url": "https://github.com/NousResearch/Hermes-Agent",
@@ -41,7 +41,7 @@
     "image": "https://opengraph.githubassets.com/1/NousResearch/Hermes-Agent",
     "badge": "\u2605 267.4k",
     "cloneCmd": "git clone https://github.com/NousResearch/Hermes-Agent.git",
-    "updated_at": "2026-12-01 15:00:23 WIB"
+    "updated_at": "2026-12-01 16:00:44 WIB"
   },
   {
     "id": "gh_browser-use_browser-use",
@@ -52,7 +52,7 @@
     "category": "Autonomous Agents",
     "type": "github",
     "language": "Python",
-    "stars": "122.4k",
+    "stars": "122.5k",
     "forks": "13706",
     "license": "MIT",
     "data_quality": "live",
@@ -61,9 +61,9 @@
     "avatar": "https://github.com/browser-use.png",
     "preview_image": "https://opengraph.githubassets.com/1/browser-use/browser-use",
     "image": "https://opengraph.githubassets.com/1/browser-use/browser-use",
-    "badge": "\u2605 122.4k",
+    "badge": "\u2605 122.5k",
     "cloneCmd": "pip install browser-use",
-    "updated_at": "2026-12-01 15:00:24 WIB"
+    "updated_at": "2026-12-01 16:00:44 WIB"
   },
   {
     "id": "gh_significant-gravitas_autogpt",
@@ -75,7 +75,7 @@
     "type": "github",
     "language": "Python",
     "stars": "188.2k",
-    "forks": "45817",
+    "forks": "45816",
     "license": "NOASSERTION",
     "data_quality": "live",
     "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
@@ -85,7 +85,7 @@
     "image": "https://opengraph.githubassets.com/1/Significant-Gravitas/AutoGPT",
     "badge": "\u2605 188.2k",
     "cloneCmd": "git clone https://github.com/Significant-Gravitas/AutoGPT.git",
-    "updated_at": "2026-12-01 15:00:24 WIB"
+    "updated_at": "2026-12-01 16:00:45 WIB"
   },
   {
     "id": "gh_ollama_ollama",
@@ -107,7 +107,7 @@
     "image": "https://opengraph.githubassets.com/1/ollama/ollama",
     "badge": "\u2605 188.7k",
     "cloneCmd": "curl -fsSL https://ollama.com/install.sh | sh",
-    "updated_at": "2026-12-01 15:00:25 WIB"
+    "updated_at": "2026-12-01 16:00:45 WIB"
   },
   {
     "id": "gh_vllm-project_vllm",
@@ -119,7 +119,7 @@
     "type": "github",
     "language": "Python",
     "stars": "97.9k",
-    "forks": "25531",
+    "forks": "25533",
     "license": "Apache-2.0",
     "data_quality": "live",
     "html_url": "https://github.com/vllm-project/vllm",
@@ -129,7 +129,7 @@
     "image": "https://opengraph.githubassets.com/1/vllm-project/vllm",
     "badge": "\u2605 97.9k",
     "cloneCmd": "pip install vllm",
-    "updated_at": "2026-12-01 15:00:25 WIB"
+    "updated_at": "2026-12-01 16:00:46 WIB"
   },
   {
     "id": "gh_ggerganov_llama.cpp",
@@ -140,8 +140,8 @@
     "category": "Model Runtimes",
     "type": "github",
     "language": "C++",
-    "stars": "136.8k",
-    "forks": "26333",
+    "stars": "136.9k",
+    "forks": "26334",
     "license": "MIT",
     "data_quality": "live",
     "html_url": "https://github.com/ggerganov/llama.cpp",
@@ -149,9 +149,9 @@
     "avatar": "https://github.com/ggerganov.png",
     "preview_image": "https://opengraph.githubassets.com/1/ggerganov/llama.cpp",
     "image": "https://opengraph.githubassets.com/1/ggerganov/llama.cpp",
-    "badge": "\u2605 136.8k",
+    "badge": "\u2605 136.9k",
     "cloneCmd": "git clone https://github.com/ggerganov/llama.cpp",
-    "updated_at": "2026-12-01 15:00:26 WIB"
+    "updated_at": "2026-12-01 16:00:46 WIB"
   },
   {
     "id": "gh_d4vinci_scrapling",
@@ -163,7 +163,7 @@
     "type": "github",
     "language": "Python",
     "stars": "107.4k",
-    "forks": "11294",
+    "forks": "11295",
     "license": "BSD-3-Clause",
     "data_quality": "live",
     "html_url": "https://github.com/D4Vinci/Scrapling",
@@ -173,7 +173,7 @@
     "image": "https://opengraph.githubassets.com/1/D4Vinci/Scrapling",
     "badge": "\u2605 107.4k",
     "cloneCmd": "pip install scrapling",
-    "updated_at": "2026-12-01 15:00:27 WIB"
+    "updated_at": "2026-12-01 16:00:47 WIB"
   },
   {
     "id": "gh_vercel_ai",
@@ -195,7 +195,7 @@
     "image": "https://opengraph.githubassets.com/1/vercel/ai",
     "badge": "\u2605 28.3k",
     "cloneCmd": "npm i ai @ai-sdk/openai",
-    "updated_at": "2026-12-01 15:00:27 WIB"
+    "updated_at": "2026-12-01 16:00:47 WIB"
   },
   {
     "id": "gh_emilkowalski_vaul",
@@ -217,7 +217,7 @@
     "image": "https://opengraph.githubassets.com/1/emilkowalski/vaul",
     "badge": "\u2605 8.8k",
     "cloneCmd": "npm i vaul",
-    "updated_at": "2026-12-01 15:00:28 WIB"
+    "updated_at": "2026-12-01 16:00:48 WIB"
   },
   {
     "id": "gh_shadcn-ui_ui",
@@ -229,7 +229,7 @@
     "type": "github",
     "language": "TypeScript",
     "stars": "129.6k",
-    "forks": "11438",
+    "forks": "11440",
     "license": "MIT",
     "data_quality": "live",
     "html_url": "https://github.com/shadcn-ui/ui",
@@ -239,7 +239,7 @@
     "image": "https://opengraph.githubassets.com/1/shadcn-ui/ui",
     "badge": "\u2605 129.6k",
     "cloneCmd": "npx shadcn-ui@latest init",
-    "updated_at": "2026-12-01 15:00:28 WIB"
+    "updated_at": "2026-12-01 16:00:48 WIB"
   },
   {
     "id": "gh_pmndrs_react-three-fiber",
@@ -261,7 +261,7 @@
     "image": "https://opengraph.githubassets.com/1/pmndrs/react-three-fiber",
     "badge": "\u2605 34.1k",
     "cloneCmd": "npm i three @react-three/fiber",
-    "updated_at": "2026-12-01 15:00:29 WIB"
+    "updated_at": "2026-12-01 16:00:49 WIB"
   },
   {
     "id": "gh_minimax-ai_skills",
@@ -283,7 +283,7 @@
     "image": "https://opengraph.githubassets.com/1/MiniMax-AI/skills",
     "badge": "\u2605 13.9k",
     "cloneCmd": "git clone https://github.com/MiniMax-AI/skills.git",
-    "updated_at": "2026-12-01 15:00:29 WIB"
+    "updated_at": "2026-12-01 16:00:49 WIB"
   },
   {
     "id": "gh_jlowin_fastmcp",
@@ -305,7 +305,7 @@
     "image": "https://opengraph.githubassets.com/1/jlowin/fastmcp",
     "badge": "\u2605 28.8k",
     "cloneCmd": "pip install fastmcp",
-    "updated_at": "2026-12-01 15:00:30 WIB"
+    "updated_at": "2026-12-01 16:00:50 WIB"
   },
   {
     "id": "gh_langchain-ai_langgraph",
@@ -317,7 +317,7 @@
     "type": "github",
     "language": "Python",
     "stars": "45.6k",
-    "forks": "7909",
+    "forks": "7910",
     "license": "MIT",
     "data_quality": "live",
     "html_url": "https://github.com/langchain-ai/langgraph",
@@ -327,6 +327,6 @@
     "image": "https://opengraph.githubassets.com/1/langchain-ai/langgraph",
     "badge": "\u2605 45.6k",
     "cloneCmd": "pip install langgraph",
-    "updated_at": "2026-12-01 15:00:30 WIB"
+    "updated_at": "2026-12-01 16:00:51 WIB"
   }
 ]
