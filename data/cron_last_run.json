@@ -1,7 +1,7 @@
 {
   "status": "online",
-  "last_sync": "2026-12-10 00:13:43 WIB",
-  "next_sync": "2026-12-10 01:00 WIB",
+  "last_sync": "2026-12-10 01:00:25 WIB",
+  "next_sync": "2026-12-10 02:00 WIB",
   "interval": "60 menit (1 jam)",
   "cron_expression": "0 * * * *",
   "total_sources_scraped": 8,
