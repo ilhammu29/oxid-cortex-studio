@@ -4,44 +4,44 @@
     "owner": "All-Hands-AI",
     "name": "OpenHands",
     "full_name": "All-Hands-AI/OpenHands",
-    "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+    "description": "Autonomous Software Engineering Agent CLI",
     "category": "Autonomous Agents",
     "type": "github",
-    "language": "TypeScript",
-    "stars": "95.3k",
-    "forks": "12791",
-    "license": "MIT",
-    "data_quality": "live",
+    "language": "Python / TypeScript",
+    "stars": null,
+    "forks": null,
+    "license": null,
+    "data_quality": "fallback",
     "html_url": "https://github.com/All-Hands-AI/OpenHands",
     "url": "https://github.com/All-Hands-AI/OpenHands",
     "avatar": "https://github.com/All-Hands-AI.png",
     "preview_image": "https://opengraph.githubassets.com/1/All-Hands-AI/OpenHands",
     "image": "https://opengraph.githubassets.com/1/All-Hands-AI/OpenHands",
-    "badge": "\u2605 95.3k",
+    "badge": "GITHUB",
     "cloneCmd": "docker run -it --pull=always -p 3000:3000 ghcr.io/all-hands-ai/openhands:latest",
-    "updated_at": "2026-12-10 18:00:13 WIB"
+    "updated_at": "2026-12-10 19:00:21 WIB"
   },
   {
     "id": "gh_nousresearch_hermes-agent",
     "owner": "NousResearch",
     "name": "Hermes-Agent",
     "full_name": "NousResearch/Hermes-Agent",
-    "description": "The agent that grows with you",
+    "description": "Autonomous multi-agent harness with real CLI execution",
     "category": "Autonomous Agents",
     "type": "github",
     "language": "Python",
-    "stars": "269.8k",
-    "forks": "61617",
-    "license": "NOASSERTION",
-    "data_quality": "live",
+    "stars": null,
+    "forks": null,
+    "license": null,
+    "data_quality": "fallback",
     "html_url": "https://github.com/NousResearch/Hermes-Agent",
     "url": "https://github.com/NousResearch/Hermes-Agent",
     "avatar": "https://github.com/NousResearch.png",
     "preview_image": "https://opengraph.githubassets.com/1/NousResearch/Hermes-Agent",
     "image": "https://opengraph.githubassets.com/1/NousResearch/Hermes-Agent",
-    "badge": "\u2605 269.8k",
+    "badge": "GITHUB",
     "cloneCmd": "git clone https://github.com/NousResearch/Hermes-Agent.git",
-    "updated_at": "2026-12-10 18:00:13 WIB"
+    "updated_at": "2026-12-10 19:00:26 WIB"
   },
   {
     "id": "gh_browser-use_browser-use",
@@ -63,7 +63,7 @@
     "image": "https://opengraph.githubassets.com/1/browser-use/browser-use",
     "badge": "\u2605 123.2k",
     "cloneCmd": "pip install browser-use",
-    "updated_at": "2026-12-10 18:00:14 WIB"
+    "updated_at": "2026-12-10 19:00:27 WIB"
   },
   {
     "id": "gh_significant-gravitas_autogpt",
@@ -75,7 +75,7 @@
     "type": "github",
     "language": "Python",
     "stars": "188.4k",
-    "forks": "45807",
+    "forks": "45806",
     "license": "NOASSERTION",
     "data_quality": "live",
     "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
@@ -85,7 +85,7 @@
     "image": "https://opengraph.githubassets.com/1/Significant-Gravitas/AutoGPT",
     "badge": "\u2605 188.4k",
     "cloneCmd": "git clone https://github.com/Significant-Gravitas/AutoGPT.git",
-    "updated_at": "2026-12-10 18:00:14 WIB"
+    "updated_at": "2026-12-10 19:00:28 WIB"
   },
   {
     "id": "gh_ollama_ollama",
@@ -97,7 +97,7 @@
     "type": "github",
     "language": "Go",
     "stars": "189.8k",
-    "forks": "19503",
+    "forks": "19506",
     "license": "MIT",
     "data_quality": "live",
     "html_url": "https://github.com/ollama/ollama",
@@ -107,29 +107,29 @@
     "image": "https://opengraph.githubassets.com/1/ollama/ollama",
     "badge": "\u2605 189.8k",
     "cloneCmd": "curl -fsSL https://ollama.com/install.sh | sh",
-    "updated_at": "2026-12-10 18:00:15 WIB"
+    "updated_at": "2026-12-10 19:00:28 WIB"
   },
   {
     "id": "gh_vllm-project_vllm",
     "owner": "vllm-project",
     "name": "vllm",
     "full_name": "vllm-project/vllm",
-    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "description": "High-throughput and memory-efficient LLM serving engine",
     "category": "Model Runtimes",
     "type": "github",
-    "language": "Python",
-    "stars": "98.6k",
-    "forks": "25988",
-    "license": "Apache-2.0",
-    "data_quality": "live",
+    "language": "Python / CUDA",
+    "stars": null,
+    "forks": null,
+    "license": null,
+    "data_quality": "fallback",
     "html_url": "https://github.com/vllm-project/vllm",
     "url": "https://github.com/vllm-project/vllm",
     "avatar": "https://github.com/vllm-project.png",
     "preview_image": "https://opengraph.githubassets.com/1/vllm-project/vllm",
     "image": "https://opengraph.githubassets.com/1/vllm-project/vllm",
-    "badge": "\u2605 98.6k",
+    "badge": "GITHUB",
     "cloneCmd": "pip install vllm",
-    "updated_at": "2026-12-10 18:00:15 WIB"
+    "updated_at": "2026-12-10 19:00:33 WIB"
   },
   {
     "id": "gh_ggerganov_llama.cpp",
@@ -141,7 +141,7 @@
     "type": "github",
     "language": "C++",
     "stars": "138.5k",
-    "forks": "26954",
+    "forks": "26956",
     "license": "MIT",
     "data_quality": "live",
     "html_url": "https://github.com/ggerganov/llama.cpp",
@@ -151,29 +151,29 @@
     "image": "https://opengraph.githubassets.com/1/ggerganov/llama.cpp",
     "badge": "\u2605 138.5k",
     "cloneCmd": "git clone https://github.com/ggerganov/llama.cpp",
-    "updated_at": "2026-12-10 18:00:16 WIB"
+    "updated_at": "2026-12-10 19:00:35 WIB"
   },
   {
     "id": "gh_d4vinci_scrapling",
     "owner": "D4Vinci",
     "name": "Scrapling",
     "full_name": "D4Vinci/Scrapling",
-    "description": "\ud83d\udd77\ufe0f The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+    "description": "Adaptive stealth web scraping engine without getting blocked",
     "category": "Frontend & Scraper",
     "type": "github",
     "language": "Python",
-    "stars": "108.8k",
-    "forks": "11458",
-    "license": "BSD-3-Clause",
-    "data_quality": "live",
+    "stars": null,
+    "forks": null,
+    "license": null,
+    "data_quality": "fallback",
     "html_url": "https://github.com/D4Vinci/Scrapling",
     "url": "https://github.com/D4Vinci/Scrapling",
     "avatar": "https://github.com/D4Vinci.png",
     "preview_image": "https://opengraph.githubassets.com/1/D4Vinci/Scrapling",
     "image": "https://opengraph.githubassets.com/1/D4Vinci/Scrapling",
-    "badge": "\u2605 108.8k",
+    "badge": "GITHUB",
     "cloneCmd": "pip install scrapling",
-    "updated_at": "2026-12-10 18:00:17 WIB"
+    "updated_at": "2026-12-10 19:00:40 WIB"
   },
   {
     "id": "gh_vercel_ai",
@@ -185,7 +185,7 @@
     "type": "github",
     "language": "TypeScript",
     "stars": "28.5k",
-    "forks": "5891",
+    "forks": "5892",
     "license": "NOASSERTION",
     "data_quality": "live",
     "html_url": "https://github.com/vercel/ai",
@@ -195,7 +195,7 @@
     "image": "https://opengraph.githubassets.com/1/vercel/ai",
     "badge": "\u2605 28.5k",
     "cloneCmd": "npm i ai @ai-sdk/openai",
-    "updated_at": "2026-12-10 18:00:17 WIB"
+    "updated_at": "2026-12-10 19:00:40 WIB"
   },
   {
     "id": "gh_emilkowalski_vaul",
@@ -217,7 +217,7 @@
     "image": "https://opengraph.githubassets.com/1/emilkowalski/vaul",
     "badge": "\u2605 8.9k",
     "cloneCmd": "npm i vaul",
-    "updated_at": "2026-12-10 18:00:18 WIB"
+    "updated_at": "2026-12-10 19:00:41 WIB"
   },
   {
     "id": "gh_shadcn-ui_ui",
@@ -239,29 +239,29 @@
     "image": "https://opengraph.githubassets.com/1/shadcn-ui/ui",
     "badge": "\u2605 130.4k",
     "cloneCmd": "npx shadcn-ui@latest init",
-    "updated_at": "2026-12-10 18:00:18 WIB"
+    "updated_at": "2026-12-10 19:00:41 WIB"
   },
   {
     "id": "gh_pmndrs_react-three-fiber",
     "owner": "pmndrs",
     "name": "react-three-fiber",
     "full_name": "pmndrs/react-three-fiber",
-    "description": "\ud83c\udde8\ud83c\udded A React renderer for Three.js",
+    "description": "A React renderer for Three.js WebGL and 3D canvas in browser",
     "category": "Design Systems",
     "type": "github",
-    "language": "TypeScript",
-    "stars": "34.3k",
-    "forks": "2175",
-    "license": "MIT",
-    "data_quality": "live",
+    "language": "JavaScript / GLSL",
+    "stars": null,
+    "forks": null,
+    "license": null,
+    "data_quality": "fallback",
     "html_url": "https://github.com/pmndrs/react-three-fiber",
     "url": "https://github.com/pmndrs/react-three-fiber",
     "avatar": "https://github.com/pmndrs.png",
     "preview_image": "https://opengraph.githubassets.com/1/pmndrs/react-three-fiber",
     "image": "https://opengraph.githubassets.com/1/pmndrs/react-three-fiber",
-    "badge": "\u2605 34.3k",
+    "badge": "GITHUB",
     "cloneCmd": "npm i three @react-three/fiber",
-    "updated_at": "2026-12-10 18:00:19 WIB"
+    "updated_at": "2026-12-10 19:00:46 WIB"
   },
   {
     "id": "gh_minimax-ai_skills",
@@ -271,19 +271,19 @@
     "description": "36 ShaderToy GLSL Canvas Techniques for web developers",
     "category": "Design Systems",
     "type": "github",
-    "language": "C#",
-    "stars": "14.0k",
-    "forks": "1217",
-    "license": "MIT",
-    "data_quality": "live",
+    "language": "GLSL / Shaders",
+    "stars": null,
+    "forks": null,
+    "license": null,
+    "data_quality": "fallback",
     "html_url": "https://github.com/MiniMax-AI/skills",
     "url": "https://github.com/MiniMax-AI/skills",
     "avatar": "https://github.com/MiniMax-AI.png",
     "preview_image": "https://opengraph.githubassets.com/1/MiniMax-AI/skills",
     "image": "https://opengraph.githubassets.com/1/MiniMax-AI/skills",
-    "badge": "\u2605 14.0k",
+    "badge": "GITHUB",
     "cloneCmd": "git clone https://github.com/MiniMax-AI/skills.git",
-    "updated_at": "2026-12-10 18:00:20 WIB"
+    "updated_at": "2026-12-10 19:00:52 WIB"
   },
   {
     "id": "gh_jlowin_fastmcp",
@@ -305,7 +305,7 @@
     "image": "https://opengraph.githubassets.com/1/jlowin/fastmcp",
     "badge": "\u2605 28.9k",
     "cloneCmd": "pip install fastmcp",
-    "updated_at": "2026-12-10 18:00:21 WIB"
+    "updated_at": "2026-12-10 19:00:54 WIB"
   },
   {
     "id": "gh_langchain-ai_langgraph",
@@ -327,6 +327,6 @@
     "image": "https://opengraph.githubassets.com/1/langchain-ai/langgraph",
     "badge": "\u2605 46.1k",
     "cloneCmd": "pip install langgraph",
-    "updated_at": "2026-12-10 18:00:21 WIB"
+    "updated_at": "2026-12-10 19:00:54 WIB"
   }
 ]
